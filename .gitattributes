@@ -1,0 +1,9 @@
+* text=auto
+*.c text eol=lf
+*.h text eol=lf
+*.md text eol=lf
+*.uvprojx text eol=crlf
+*.ioc text eol=crlf
+**/Drivers/** linguist-vendored
+**/freeRTOS/** linguist-vendored
+**/fix_height/VL53L1X_* linguist-vendored
